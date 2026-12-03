@@ -1,0 +1,40 @@
+question,setting,expected_sources,retrieved_sources,hit
+What is the main idea of the Transformer architecture?,bm25_top3,"[('attention', 1)]","[('attention', 15), ('chunking', 37), ('chunking', 37)]",False
+What is the main idea of the Transformer architecture?,bm25_top5,"[('attention', 1)]","[('attention', 15), ('chunking', 37), ('chunking', 37), ('chunking', 17), ('moshi', 7)]",False
+What is the main idea of the Transformer architecture?,bm25_top8,"[('attention', 1)]","[('attention', 15), ('chunking', 37), ('chunking', 37), ('chunking', 17), ('moshi', 7), ('moshi', 63), ('chunking', 37), ('attention', 14)]",False
+What is self-attention?,bm25_top3,"[('attention', 2)]","[('attention', 15), ('attention', 14), ('attention', 2)]",True
+What is self-attention?,bm25_top5,"[('attention', 2)]","[('attention', 15), ('attention', 14), ('attention', 2), ('attention', 6), ('attention', 6)]",True
+What is self-attention?,bm25_top8,"[('attention', 2)]","[('attention', 15), ('attention', 14), ('attention', 2), ('attention', 6), ('attention', 6), ('attention', 3), ('attention', 5), ('attention', 6)]",True
+What are the three inputs used in scaled dot-product attention?,bm25_top3,"[('attention', 4)]","[('attention', 4), ('attention', 4), ('attention', 5)]",True
+What are the three inputs used in scaled dot-product attention?,bm25_top5,"[('attention', 4)]","[('attention', 4), ('attention', 4), ('attention', 5), ('attention', 1), ('attention', 9)]",True
+What are the three inputs used in scaled dot-product attention?,bm25_top8,"[('attention', 4)]","[('attention', 4), ('attention', 4), ('attention', 5), ('attention', 1), ('attention', 9), ('attention', 14), ('attention', 15), ('chunking', 17)]",True
+What is the benefit of multi-head attention?,bm25_top3,"[('attention', 5)]","[('attention', 5), ('attention', 4), ('attention', 14)]",True
+What is the benefit of multi-head attention?,bm25_top5,"[('attention', 5)]","[('attention', 5), ('attention', 4), ('attention', 14), ('attention', 3), ('attention', 15)]",True
+What is the benefit of multi-head attention?,bm25_top8,"[('attention', 5)]","[('attention', 5), ('attention', 4), ('attention', 14), ('attention', 3), ('attention', 15), ('attention', 2), ('attention', 4), ('attention', 1)]",True
+How many identical layers are used in the Transformer encoder?,bm25_top3,"[('attention', 3)]","[('attention', 3), ('moshi', 32), ('chunking', 6)]",True
+How many identical layers are used in the Transformer encoder?,bm25_top5,"[('attention', 3)]","[('attention', 3), ('moshi', 32), ('chunking', 6), ('chunking', 37), ('moshi', 37)]",True
+How many identical layers are used in the Transformer encoder?,bm25_top8,"[('attention', 3)]","[('attention', 3), ('moshi', 32), ('chunking', 6), ('chunking', 37), ('moshi', 37), ('attention', 6), ('attention', 10), ('attention', 5)]",True
+What is the main purpose of dynamic chunking in H-Net?,bm25_top3,"[('chunking', 1)]","[('chunking', 12), ('chunking', 21), ('chunking', 6)]",False
+What is the main purpose of dynamic chunking in H-Net?,bm25_top5,"[('chunking', 1)]","[('chunking', 12), ('chunking', 21), ('chunking', 6), ('chunking', 2), ('chunking', 22)]",False
+What is the main purpose of dynamic chunking in H-Net?,bm25_top8,"[('chunking', 1)]","[('chunking', 12), ('chunking', 21), ('chunking', 6), ('chunking', 2), ('chunking', 22), ('chunking', 2), ('chunking', 33), ('chunking', 20)]",False
+What is the relationship between subword tokenization and chunking?,bm25_top3,"[('chunking', 4)]","[('chunking', 4), ('chunking', 39), ('chunking', 34)]",True
+What is the relationship between subword tokenization and chunking?,bm25_top5,"[('chunking', 4)]","[('chunking', 4), ('chunking', 39), ('chunking', 34), ('chunking', 33), ('chunking', 2)]",True
+What is the relationship between subword tokenization and chunking?,bm25_top8,"[('chunking', 4)]","[('chunking', 4), ('chunking', 39), ('chunking', 34), ('chunking', 33), ('chunking', 2), ('chunking', 1), ('attention', 14), ('chunking', 34)]",True
+What does the confidence coefficient measure in the H-Net routing module?,bm25_top3,"[('chunking', 8)]","[('chunking', 8), ('chunking', 17), ('chunking', 7)]",True
+What does the confidence coefficient measure in the H-Net routing module?,bm25_top5,"[('chunking', 8)]","[('chunking', 8), ('chunking', 17), ('chunking', 7), ('chunking', 18), ('chunking', 10)]",True
+What does the confidence coefficient measure in the H-Net routing module?,bm25_top8,"[('chunking', 8)]","[('chunking', 8), ('chunking', 17), ('chunking', 7), ('chunking', 18), ('chunking', 10), ('chunking', 6), ('chunking', 38), ('chunking', 3)]",True
+What type of model is Moshi?,bm25_top3,"[('moshi', 1)]","[('moshi', 30), ('moshi', 63), ('attention', 15)]",False
+What type of model is Moshi?,bm25_top5,"[('moshi', 1)]","[('moshi', 30), ('moshi', 63), ('attention', 15), ('attention', 6), ('moshi', 37)]",False
+What type of model is Moshi?,bm25_top8,"[('moshi', 1)]","[('moshi', 30), ('moshi', 63), ('attention', 15), ('attention', 6), ('moshi', 37), ('moshi', 64), ('moshi', 31), ('moshi', 62)]",False
+What is the purpose of Inner Monologue in Moshi?,bm25_top3,"[('moshi', 7)]","[('moshi', 29), ('moshi', 28), ('moshi', 31)]",False
+What is the purpose of Inner Monologue in Moshi?,bm25_top5,"[('moshi', 7)]","[('moshi', 29), ('moshi', 28), ('moshi', 31), ('moshi', 26), ('moshi', 5)]",False
+What is the purpose of Inner Monologue in Moshi?,bm25_top8,"[('moshi', 7)]","[('moshi', 29), ('moshi', 28), ('moshi', 31), ('moshi', 26), ('moshi', 5), ('moshi', 6), ('attention', 15), ('moshi', 38)]",False
+How is the term token used in the Attention and Moshi papers?,bm25_top3,"[('attention', 9), ('moshi', 15)]","[('moshi', 26), ('moshi', 62), ('moshi', 57)]",False
+How is the term token used in the Attention and Moshi papers?,bm25_top5,"[('attention', 9), ('moshi', 15)]","[('moshi', 26), ('moshi', 62), ('moshi', 57), ('attention', 4), ('attention', 10)]",False
+How is the term token used in the Attention and Moshi papers?,bm25_top8,"[('attention', 9), ('moshi', 15)]","[('moshi', 26), ('moshi', 62), ('moshi', 57), ('attention', 4), ('attention', 10), ('attention', 2), ('chunking', 39), ('attention', 2)]",False
+How does pooling appear in the Moshi and Dynamic Chunking papers?,bm25_top3,"[('moshi', 12), ('chunking', 3), ('chunking', 36)]","[('chunking', 28), ('chunking', 6), ('chunking', 21)]",False
+How does pooling appear in the Moshi and Dynamic Chunking papers?,bm25_top5,"[('moshi', 12), ('chunking', 3), ('chunking', 36)]","[('chunking', 28), ('chunking', 6), ('chunking', 21), ('chunking', 33), ('chunking', 12)]",False
+How does pooling appear in the Moshi and Dynamic Chunking papers?,bm25_top8,"[('moshi', 12), ('chunking', 3), ('chunking', 36)]","[('chunking', 28), ('chunking', 6), ('chunking', 21), ('chunking', 33), ('chunking', 12), ('moshi', 62), ('chunking', 2), ('moshi', 35)]",False
+What does the term stream refer to in the Moshi paper compared with a normal text sequence?,bm25_top3,"[('moshi', 15)]","[('moshi', 21), ('moshi', 63), ('chunking', 5)]",False
+What does the term stream refer to in the Moshi paper compared with a normal text sequence?,bm25_top5,"[('moshi', 15)]","[('moshi', 21), ('moshi', 63), ('chunking', 5), ('chunking', 33), ('moshi', 37)]",False
+What does the term stream refer to in the Moshi paper compared with a normal text sequence?,bm25_top8,"[('moshi', 15)]","[('moshi', 21), ('moshi', 63), ('chunking', 5), ('chunking', 33), ('moshi', 37), ('moshi', 6), ('moshi', 31), ('moshi', 7)]",False

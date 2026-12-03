@@ -1,0 +1,173 @@
+﻿question_number,question,expected_answer,expected_paper_and_page,retrieval_setting,generated_answer,citations,retrieved_chunks,status,answer_grade
+1,What is the main idea of the Transformer architecture?,It uses attention mechanisms instead of recurrence and convolution.,attention.pdf - Page 1,bm25_top3,The answer is not available in the supplied papers.,"[attention.pdf, p. 15]; [chunking.pdf, p. 37]",3,ok,refused_wrongly
+2,What is self-attention?,It relates different positions of a single sequence to compute its representation.,attention.pdf - Page 2,bm25_top3,"Self‑attention (also called intra‑attention) is an attention mechanism that relates different positions of a single sequence in order to compute a representation of that sequence【attention.pdf, p. 2】.","[attention.pdf, p. 15]; [attention.pdf, p. 14]; [attention.pdf, p. 2]",3,ok,correct
+3,What are the three inputs used in scaled dot-product attention?,"Query, Key and Value (Q, K, V).",attention.pdf - Page 4,bm25_top3,"The scaled dot‑product attention takes **three inputs**:
+
+1. **Queries (Q)**  
+2. **Keys (K)**  
+3. **Values (V)**  
+
+These are described in the paper as “the input consists of queries and keys of dimension \(d_k\), and values of dimension \(d_v\)”【attention.pdf, p. 4】.","[attention.pdf, p. 4]; [attention.pdf, p. 5]",3,ok,correct
+4,What is the benefit of multi-head attention?,It allows the model to attend to information from different representation subspaces at different positions.,attention.pdf - Page 5,bm25_top3,"The benefit of multi‑head attention is that it lets the model **jointly attend to information from different representation subspaces at different positions**. With only a single attention head, the averaging of these subspaces would inhibit this ability.  
+*Source: attention.pdf, p. 5*","[attention.pdf, p. 5]; [attention.pdf, p. 4]; [attention.pdf, p. 14]",3,ok,correct
+5,How many identical layers are used in the Transformer encoder?,Six identical layers.,attention.pdf - Page 3,bm25_top3,"The Transformer encoder uses **6 identical layers** (each consisting of a multi‑head self‑attention sub‑layer followed by a feed‑forward sub‑layer).  
+*Source: attention.pdf, p. 3*","[attention.pdf, p. 3]; [moshi.pdf, p. 32]; [chunking.pdf, p. 6]",3,ok,correct
+6,What is the main purpose of dynamic chunking in H-Net?,It learns content-dependent and context-dependent segmentation of input sequences.,chunking.pdf - Page 1,bm25_top3,"**Answer**
+
+Dynamic chunking in H‑Net is designed to let the model learn where to split the input sequence during training. By doing so, it can
+
+* identify semantically meaningful units in a context‑dependent way,
+* compress low‑information regions while preserving high‑information content, and
+* allocate computational resources more efficiently, enabling a nested, multi‑stage hierarchy of useful features.
+
+These benefits are highlighted in the paper’s discussion of H‑Net’s performance gains over static‑width chunking and over strong heuristics (p. 12) and in the description of the dynamic chunking mechanism itself (p. 6). The architecture is noted as the first to enable such dynamic, multi‑stage hierarchies (p. 21).","[chunking.pdf, p. 12]; [chunking.pdf, p. 21]; [chunking.pdf, p. 6]",3,ok,correct
+7,What is the relationship between subword tokenization and chunking?,Subword tokenization is a special case of chunking that builds higher-level abstractions from low-level data.,chunking.pdf - Page 4,bm25_top3,"Subword tokenization is a specific instance of the broader process of chunking.  
+In the paper, the authors state that “subword tokenization in language models is a special case of chunking—the process of building higher‑level abstractions from low‑level data”【chunking.pdf, p. 4】. Thus, chunking generalizes tokenization to higher‑level groupings (e.g., words into phrases, clauses, sentences), while subword tokenization is one particular way of chunking raw text.","[chunking.pdf, p. 4]; [chunking.pdf, p. 39]; [chunking.pdf, p. 34]",3,ok,correct
+8,What does the confidence coefficient measure in the H-Net routing module?,It measures confidence in boundary decisions.,chunking.pdf - Page 8,bm25_top3,"The confidence coefficient \(c_t\) quantifies how confident the routing module is about its boundary decisions.  
+- For a true boundary (\(b_t = 1\)), \(c_t = p_t\) rewards high boundary probabilities.  
+- For a non‑boundary (\(b_t = 0\)), \(c_t = 1 - p_t\) penalizes false boundary predictions.  
+
+Thus, \(c_t\) encourages the model to output probabilities close to 1.0 at true boundaries and close to 0.0 elsewhere.  
+*(chunking.pdf, p. 8)*","[chunking.pdf, p. 8]; [chunking.pdf, p. 17]; [chunking.pdf, p. 7]",3,ok,correct
+9,What type of model is Moshi?,A speech-text foundation model for real-time full-duplex spoken dialogue.,moshi.pdf - Page 1,bm25_top3,"Moshi is a **speech‑text foundation model designed for real‑time dialogue**【moshi.pdf, p. 63】.","[moshi.pdf, p. 30]; [moshi.pdf, p. 63]; [attention.pdf, p. 15]",3,ok,correct
+10,What is the purpose of Inner Monologue in Moshi?,It jointly models text and audio tokens.,moshi.pdf - Page 7,bm25_top3,,"[moshi.pdf, p. 29]; [moshi.pdf, p. 28]; [moshi.pdf, p. 31]",3,empty_response,wrong
+11,What is the monthly subscription price of Moshi?,NOT_IN_PAPERS - The papers don't say.,Not covered in any paper,bm25_top3,The answer is not available in the supplied papers.,"[moshi.pdf, p. 63]; [attention.pdf, p. 15]; [moshi.pdf, p. 64]",3,ok,refused_correctly
+12,What is the Android application package name of Moshi?,NOT_IN_PAPERS - The papers don't say.,Not covered in any paper,bm25_top3,The answer is not available in the supplied papers.,"[attention.pdf, p. 15]; [attention.pdf, p. 14]; [moshi.pdf, p. 30]",3,ok,refused_correctly
+13,What is the exact AWS deployment cost of the H-Net model?,NOT_IN_PAPERS - The papers don't say.,Not covered in any paper,bm25_top3,The answer is not available in the supplied papers.,"[chunking.pdf, p. 38]; [moshi.pdf, p. 36]; [chunking.pdf, p. 23]",3,ok,refused_correctly
+14,Which college does Om Tupe attend?,NOT_IN_PAPERS - The papers don't say.,Not covered in any paper,bm25_top3,The answer is not available in the supplied papers.,"[moshi.pdf, p. 64]; [attention.pdf, p. 5]",3,ok,refused_correctly
+15,What is the personal phone number of the authors?,NOT_IN_PAPERS - The papers don't say.,Not covered in any paper,bm25_top3,The answer is not available in the supplied papers.,"[moshi.pdf, p. 37]; [attention.pdf, p. 15]; [moshi.pdf, p. 18]",3,ok,refused_correctly
+16,How is the term token used in the Attention and Moshi papers?,"Attention discusses text representations such as word-piece tokens, while Moshi uses text tokens and audio-related semantic and acoustic tokens.",attention.pdf - Page 9; moshi.pdf - Page 15,bm25_top3,The answer is not available in the supplied papers.,"[moshi.pdf, p. 26]; [moshi.pdf, p. 62]; [moshi.pdf, p. 57]",3,ok,refused_correctly
+17,How does pooling appear in the Moshi and Dynamic Chunking papers?,"Moshi uses average pooling in its audio processing, while Dynamic Chunking discusses pooling and compression within chunk boundaries.",moshi.pdf - Page 12; chunking.pdf - Page 3 and Page 36,bm25_top3,The answer is not available in the supplied papers.,"[chunking.pdf, p. 28]; [chunking.pdf, p. 6]; [chunking.pdf, p. 21]",3,ok,refused_correctly
+18,What does the term stream refer to in the Moshi paper compared with a normal text sequence?,"Moshi uses parallel streams to represent its speech and the user's speech, including audio and text-related tokens.",moshi.pdf - Page 15                         ,bm25_top3,"In the Moshi paper, **“stream” refers to the continuous audio signal** that the model processes, as opposed to a discrete sequence of text tokens.  
+- The paper describes adding a scaled‑down copy of *Moshi’s stream* into the user’s stream (p. 21).  
+- It also notes a 2‑second delay for the *audio stream* relative to the text (p. 21).  
+
+Thus, “stream” in Moshi denotes the audio waveform being handled by the model, whereas a normal text sequence is a sequence of discrete tokens.","[moshi.pdf, p. 21]; [moshi.pdf, p. 63]; [chunking.pdf, p. 5]",3,ok,wrong
+1,What is the main idea of the Transformer architecture?,It uses attention mechanisms instead of recurrence and convolution.,attention.pdf - Page 1,bm25_top5,The answer is not available in the supplied papers.,"[attention.pdf, p. 15]; [chunking.pdf, p. 37]; [chunking.pdf, p. 17]; [moshi.pdf, p. 7]",5,ok,refused_wrongly
+2,What is self-attention?,It relates different positions of a single sequence to compute its representation.,attention.pdf - Page 2,bm25_top5,"Self‑attention (also called intra‑attention) is an attention mechanism that relates different positions of a **single sequence** in order to compute a representation of that sequence.  
+*Source: “Attention Is All You Need” (attention.pdf), page 2.*","[attention.pdf, p. 15]; [attention.pdf, p. 14]; [attention.pdf, p. 2]; [attention.pdf, p. 6]",5,ok,correct
+3,What are the three inputs used in scaled dot-product attention?,"Query, Key and Value (Q, K, V).",attention.pdf - Page 4,bm25_top5,"The scaled dot‑product attention takes **three inputs**:
+
+1. **Queries** (Q)  
+2. **Keys** (K)  
+3. **Values** (V)  
+
+These are the matrices used in the formula  
+\[
+\text{Attention}(Q,K,V)=\text{softmax}\!\left(\frac{QK^{\top}}{\sqrt{d_k}}\right)V
+\]  
+(see *Attention Is All You Need*, p. 4).","[attention.pdf, p. 4]; [attention.pdf, p. 5]; [attention.pdf, p. 1]; [attention.pdf, p. 9]",5,ok,correct
+4,What is the benefit of multi-head attention?,It allows the model to attend to information from different representation subspaces at different positions.,attention.pdf - Page 5,bm25_top5,"Multi‑head attention lets the model **simultaneously attend to information from several different representation sub‑spaces at different positions**.  
+With only one head the attention weights are averaged, which limits the model’s ability to capture diverse patterns. By running several heads in parallel, each head can focus on a distinct aspect of the input, and the concatenated outputs are then projected back to the full dimensionality.  
+
+*Source: “attention.pdf”, page 5.*","[attention.pdf, p. 5]; [attention.pdf, p. 4]; [attention.pdf, p. 14]; [attention.pdf, p. 3]; [attention.pdf, p. 15]",5,ok,correct
+5,How many identical layers are used in the Transformer encoder?,Six identical layers.,attention.pdf - Page 3,bm25_top5,"The Transformer encoder uses **6 identical layers**【attention.pdf, p. 3】.","[attention.pdf, p. 3]; [moshi.pdf, p. 32]; [chunking.pdf, p. 6]; [chunking.pdf, p. 37]; [moshi.pdf, p. 37]",5,ok,correct
+6,What is the main purpose of dynamic chunking in H-Net?,It learns content-dependent and context-dependent segmentation of input sequences.,chunking.pdf - Page 1,bm25_top5,"Dynamic chunking in H‑Net is designed to learn data‑dependent segmentation of raw sequences end‑to‑end.  
+Its main purpose is to replace fixed, hand‑crafted tokenization heuristics with a content‑aware, context‑dependent chunking strategy that:
+
+* identifies semantically meaningful units adaptively,  
+* compresses low‑information regions while preserving high‑information content, and  
+* allocates computational resources efficiently across the hierarchy.  
+
+This enables H‑Net to match the efficiency of tokenized pipelines while improving modeling ability.  
+
+**Citations**  
+- “H‑Net learns chunking boundaries through end‑to‑end training, allowing it to identify semantically meaningful units adaptively. Furthermore, this dynamic approach enables the model to allocate computational resources efficiently by compressing low‑information regions while preserving high‑information content.” (p. 6)  
+- “H‑Nets match the efficiency of tokenized pipelines while substantially improving modeling ability, by replacing handcrafted heuristics with content‑aware and context‑dependent segmentation learned from data.” (p. 2)  
+- “H‑Net (1‑stage) is stronger than H‑Net (space), validating that our dynamic chunking mechanism","[chunking.pdf, p. 12]; [chunking.pdf, p. 21]; [chunking.pdf, p. 6]; [chunking.pdf, p. 2]; [chunking.pdf, p. 22]",5,ok,correct
+7,What is the relationship between subword tokenization and chunking?,Subword tokenization is a special case of chunking that builds higher-level abstractions from low-level data.,chunking.pdf - Page 4,bm25_top5,"Subword tokenization is simply a particular instance of the broader process called **chunking**.  
+Chunking refers to building higher‑level abstractions from low‑level data (e.g., combining characters into words, words into phrases, etc.). Subword tokenization—splitting text into sub‑word units such as bytes or BPE tokens—is one way of performing this segmentation, and the paper treats it as a special case of the general chunking framework.  
+
+**Citation**: “Subword tokenization in language models is a special case of chunking—the process of building higher‑level abstractions from low‑level data” (chunking.pdf, p. 4).","[chunking.pdf, p. 4]; [chunking.pdf, p. 39]; [chunking.pdf, p. 34]; [chunking.pdf, p. 33]; [chunking.pdf, p. 2]",5,ok,correct
+8,What does the confidence coefficient measure in the H-Net routing module?,It measures confidence in boundary decisions.,chunking.pdf - Page 8,bm25_top5,"The confidence coefficient \(c_t\) measures how confident the routing module is in its boundary decisions.  
+- For a true boundary (\(b_t = 1\)), \(c_t = p_t\) rewards high boundary probabilities.  
+- For a non‑boundary (\(b_t = 0\)), \(c_t = 1 - p_t\) penalizes false boundary predictions.  
+
+Thus, \(c_t\) encourages the model to output probabilities close to 1.0 at true boundaries and close to 0.0 elsewhere.  
+*(Source: chunking.pdf, p. 8)*","[chunking.pdf, p. 8]; [chunking.pdf, p. 17]; [chunking.pdf, p. 7]; [chunking.pdf, p. 18]; [chunking.pdf, p. 10]",5,ok,correct
+9,What type of model is Moshi?,A speech-text foundation model for real-time full-duplex spoken dialogue.,moshi.pdf - Page 1,bm25_top5,"Moshi is a **speech‑text foundation model designed for real‑time dialogue**【moshi.pdf, p. 63】.","[moshi.pdf, p. 30]; [moshi.pdf, p. 63]; [attention.pdf, p. 15]; [attention.pdf, p. 6]; [moshi.pdf, p. 37]",5,ok,correct
+10,What is the purpose of Inner Monologue in Moshi?,It jointly models text and audio tokens.,moshi.pdf - Page 7,bm25_top5,"**Purpose of Inner Monologue in Moshi**
+
+Inner Monologue is a key architectural and training component that lets Moshi model speech as a *hierarchical chain* of text, semantic, and acoustic tokens. By predicting this structured sequence, Inner Monologue
+
+1. **Combines aligned text and audio data** – it allows the model to represent every utterance both as text and as speech, rather than switching between modalities (p. 5).  
+2. **Enables arbitrary‑voice generation** – integrating acoustic tokens into the same generative model lets Moshi produce speech in any voice or condition (p. 5).  
+3. **Improves performance** – treating text tokens as a prefix to audio tokens (the “inner monologue”) boosts accuracy on spoken‑question benchmarks and improves linguistic quality (p. 26, p. 29).  
+4. **Supports streaming TTS/ASR** – by adjusting the delay between text and audio tokens, Inner Monologue can be used for real‑time speech‑to‑speech or speech‑to‑text systems (p. 31).  
+
+Thus, Inner Monologue’s purpose is to provide a unified, hierarchical representation of speech that improves accuracy, flexibility, and real‑time capabilities.","[moshi.pdf, p. 29]; [moshi.pdf, p. 28]; [moshi.pdf, p. 31]; [moshi.pdf, p. 26]; [moshi.pdf, p. 5]",5,ok,correct
+11,What is the monthly subscription price of Moshi?,NOT_IN_PAPERS - The papers don't say.,Not covered in any paper,bm25_top5,The answer is not available in the supplied papers.,"[moshi.pdf, p. 63]; [attention.pdf, p. 15]; [moshi.pdf, p. 64]; [attention.pdf, p. 14]",5,ok,refused_correctly
+12,What is the Android application package name of Moshi?,NOT_IN_PAPERS - The papers don't say.,Not covered in any paper,bm25_top5,The answer is not available in the supplied papers.,"[attention.pdf, p. 15]; [attention.pdf, p. 14]; [moshi.pdf, p. 30]; [moshi.pdf, p. 63]; [moshi.pdf, p. 18]",5,ok,refused_correctly
+13,What is the exact AWS deployment cost of the H-Net model?,NOT_IN_PAPERS - The papers don't say.,Not covered in any paper,bm25_top5,The answer is not available in the supplied papers.,"[chunking.pdf, p. 38]; [moshi.pdf, p. 36]; [chunking.pdf, p. 23]; [attention.pdf, p. 8]; [chunking.pdf, p. 11]",5,ok,refused_correctly
+14,Which college does Om Tupe attend?,NOT_IN_PAPERS - The papers don't say.,Not covered in any paper,bm25_top5,The answer is not available in the supplied papers.,"[moshi.pdf, p. 64]; [attention.pdf, p. 5]; [chunking.pdf, p. 20]; [moshi.pdf, p. 21]",5,ok,refused_correctly
+15,What is the personal phone number of the authors?,NOT_IN_PAPERS - The papers don't say.,Not covered in any paper,bm25_top5,The answer is not available in the supplied papers.,"[moshi.pdf, p. 37]; [attention.pdf, p. 15]; [moshi.pdf, p. 18]; [moshi.pdf, p. 63]; [attention.pdf, p. 14]",5,ok,refused_correctly
+16,How is the term token used in the Attention and Moshi papers?,"Attention discusses text representations such as word-piece tokens, while Moshi uses text tokens and audio-related semantic and acoustic tokens.",attention.pdf - Page 9; moshi.pdf - Page 15,bm25_top5,"**Token usage in the supplied papers**
+
+| Paper | How “token” is used | Page citation |
+|-------|--------------------|---------------|
+| **Moshi** | Tokens are the discrete units that the model predicts or conditions on.  The paper distinguishes between **text tokens** (the words or sub‑words that are fed as a prefix to the audio), **audio tokens** (the quantised acoustic frames), and special tokens such as **semantic tokens** (a learned representation of the utterance), **PAD** and **EPAD** (padding tokens used at word boundaries).  These tokens are sampled or predicted by the depth‑wise Transformer. | moshi.pdf, p. 26 (text & audio tokens, semantic token) and moshi.pdf, p. 57 (PAD/EPAD and text‑to‑audio token handling) |
+| **Attention** | In the provided excerpts from the Attention paper, the term “token” does not appear.  The discussion focuses on queries, keys, values, and the attention mechanism itself. | – |
+
+**Summary**
+
+- In **Moshi**, “token” refers to","[moshi.pdf, p. 26]; [moshi.pdf, p. 62]; [moshi.pdf, p. 57]; [attention.pdf, p. 4]; [attention.pdf, p. 10]",5,ok,wrong
+17,How does pooling appear in the Moshi and Dynamic Chunking papers?,"Moshi uses average pooling in its audio processing, while Dynamic Chunking discusses pooling and compression within chunk boundaries.",moshi.pdf - Page 12; chunking.pdf - Page 3 and Page 36,bm25_top5,The answer is not available in the supplied papers.,"[chunking.pdf, p. 28]; [chunking.pdf, p. 6]; [chunking.pdf, p. 21]; [chunking.pdf, p. 33]; [chunking.pdf, p. 12]",5,ok,refused_correctly
+18,What does the term stream refer to in the Moshi paper compared with a normal text sequence?,"Moshi uses parallel streams to represent its speech and the user's speech, including audio and text-related tokens.",moshi.pdf - Page 15                         ,bm25_top5,"In the Moshi paper, **“stream” refers to the audio signal** that the model processes (e.g., Moshi’s own audio output or the user’s microphone input). This is distinct from a **normal text sequence**, which is a discrete sequence of tokens that a language model normally ingests. The paper explicitly describes adding a scaled‑down copy of “Moshi’s stream” into the user’s stream and mentions a delay of 2 seconds for the audio stream compared to the text (p. 21). Thus, “stream” denotes the continuous audio waveform, whereas a text sequence is a sequence of textual tokens.","[moshi.pdf, p. 21]; [moshi.pdf, p. 63]; [chunking.pdf, p. 5]; [chunking.pdf, p. 33]; [moshi.pdf, p. 37]",5,ok,wrong
+1,What is the main idea of the Transformer architecture?,It uses attention mechanisms instead of recurrence and convolution.,attention.pdf - Page 1,bm25_top8,The answer is not available in the supplied papers.,"[attention.pdf, p. 15]; [chunking.pdf, p. 37]; [chunking.pdf, p. 17]; [moshi.pdf, p. 7]; [moshi.pdf, p. 63]; [attention.pdf, p. 14]",8,ok,refused_wrongly
+2,What is self-attention?,It relates different positions of a single sequence to compute its representation.,attention.pdf - Page 2,bm25_top8,"Self‑attention (also called intra‑attention) is an attention mechanism that relates different positions of a single sequence in order to compute a representation of that sequence【attention.pdf, p. 2】.","[attention.pdf, p. 15]; [attention.pdf, p. 14]; [attention.pdf, p. 2]; [attention.pdf, p. 6]; [attention.pdf, p. 3]; [attention.pdf, p. 5]",8,ok,correct
+3,What are the three inputs used in scaled dot-product attention?,"Query, Key and Value (Q, K, V).",attention.pdf - Page 4,bm25_top8,"The scaled dot‑product attention takes **three inputs**:
+
+1. **Queries (Q)** – vectors of dimension \(d_k\)  
+2. **Keys (K)** – vectors of dimension \(d_k\)  
+3. **Values (V)** – vectors of dimension \(d_v\)
+
+These are the inputs used in the computation  
+\( \text{Attention}(Q,K,V)=\text{softmax}\!\left(\frac{QK^{\top}}{\sqrt{d_k}}\right)V \)【attention.pdf, p. 4】.","[attention.pdf, p. 4]; [attention.pdf, p. 5]; [attention.pdf, p. 1]; [attention.pdf, p. 9]; [attention.pdf, p. 14]; [attention.pdf, p. 15]; [chunking.pdf, p. 17]",8,ok,correct
+4,What is the benefit of multi-head attention?,It allows the model to attend to information from different representation subspaces at different positions.,attention.pdf - Page 5,bm25_top8,"**Benefit of multi‑head attention**
+
+Multi‑head attention lets the model *jointly attend to information from different representation subspaces at different positions*. With only a single attention head, the averaging of all subspaces would inhibit this ability. (attention.pdf, p. 5)","[attention.pdf, p. 5]; [attention.pdf, p. 4]; [attention.pdf, p. 14]; [attention.pdf, p. 3]; [attention.pdf, p. 15]; [attention.pdf, p. 2]; [attention.pdf, p. 1]",8,ok,correct
+5,How many identical layers are used in the Transformer encoder?,Six identical layers.,attention.pdf - Page 3,bm25_top8,"The Transformer encoder uses **6 identical layers** (N = 6).  
+*Source: “attention.pdf”, page 3.*","[attention.pdf, p. 3]; [moshi.pdf, p. 32]; [chunking.pdf, p. 6]; [chunking.pdf, p. 37]; [moshi.pdf, p. 37]; [attention.pdf, p. 6]; [attention.pdf, p. 10]; [attention.pdf, p. 5]",8,ok,correct
+6,What is the main purpose of dynamic chunking in H-Net?,It learns content-dependent and context-dependent segmentation of input sequences.,chunking.pdf - Page 1,bm25_top8,"**Answer**
+
+Dynamic chunking in H‑Net is designed to let the model learn how to split raw data into chunks *end‑to‑end*, rather than relying on fixed‑width or hand‑crafted tokenizers. By predicting data‑dependent boundaries, it compresses low‑information regions while preserving high‑information content, thereby allocating computational resources efficiently and improving overall modeling performance.  
+
+- **Source:** “Dynamic Chunking (DC) lets an H‑Net learn how to compress data in a fully end‑to‑end fashion.” (chunking.pdf, p. 2)  
+- **Source:** “H‑Net learns chunking boundaries through end‑to‑end training, allowing it to identify semantically meaningful units adaptively. Furthermore, this dynamic approach enables the model to allocate computational resources efficiently by compressing low‑information regions while preserving high‑information content.” (chunking.pdf, p. 6)  
+- **Source:** “H‑Net (1‑stage) is stronger than H‑Net (space), validating that our dynamic chunking mechanism successfully learns how to segment data in a context‑dependent way that improves over strong heuristics.” (chunking.pdf, p. ","[chunking.pdf, p. 12]; [chunking.pdf, p. 21]; [chunking.pdf, p. 6]; [chunking.pdf, p. 2]; [chunking.pdf, p. 22]; [chunking.pdf, p. 33]; [chunking.pdf, p. 20]",8,ok,correct
+7,What is the relationship between subword tokenization and chunking?,Subword tokenization is a special case of chunking that builds higher-level abstractions from low-level data.,chunking.pdf - Page 4,bm25_top8,"Subword tokenization is simply a particular instance of chunking.  
+In the paper, the authors state that “subword tokenization in language models is a special case of chunking—the process of building higher‑level abstractions from low‑level data”【chunking.pdf, p. 4】. Thus, chunking is the broader concept that includes tokenization as one way of grouping raw symbols into larger units.","[chunking.pdf, p. 4]; [chunking.pdf, p. 39]; [chunking.pdf, p. 34]; [chunking.pdf, p. 33]; [chunking.pdf, p. 2]; [chunking.pdf, p. 1]; [attention.pdf, p. 14]",8,ok,correct
+8,What does the confidence coefficient measure in the H-Net routing module?,It measures confidence in boundary decisions.,chunking.pdf - Page 8,bm25_top8,"The confidence coefficient \(c\) measures how confident the routing module is in its boundary decisions.  
+- For a true boundary (\(b_t=1\)), \(c_t = p_t\) rewards high boundary probabilities.  
+- For a non‑boundary (\(b_t=0\)), \(c_t = 1-p_t\) penalizes false boundary predictions.  
+
+Thus \(c\) encourages the model to output boundary probabilities close to 1.0 at real boundaries and close to 0.0 elsewhere.  
+*(chunking.pdf, p. 8)*","[chunking.pdf, p. 8]; [chunking.pdf, p. 17]; [chunking.pdf, p. 7]; [chunking.pdf, p. 18]; [chunking.pdf, p. 10]; [chunking.pdf, p. 6]; [chunking.pdf, p. 38]; [chunking.pdf, p. 3]",8,ok,correct
+9,What type of model is Moshi?,A speech-text foundation model for real-time full-duplex spoken dialogue.,moshi.pdf - Page 1,bm25_top8,"Moshi is a **speech‑text foundation model designed for real‑time dialogue** – an audio‑to‑audio model that can generate spoken responses directly from spoken input.  
+
+- Moshi is introduced as “a speech‑text foundation model for real‑time dialogue”【moshi.pdf, p. 30】.  
+- It is described as an audio‑to‑audio model that matches the performance of cascaded text‑based systems【moshi.pdf, p. 31】.","[moshi.pdf, p. 30]; [moshi.pdf, p. 63]; [attention.pdf, p. 15]; [attention.pdf, p. 6]; [moshi.pdf, p. 37]; [moshi.pdf, p. 64]; [moshi.pdf, p. 31]; [moshi.pdf, p. 62]",8,ok,correct
+10,What is the purpose of Inner Monologue in Moshi?,It jointly models text and audio tokens.,moshi.pdf - Page 7,bm25_top8,,"[moshi.pdf, p. 29]; [moshi.pdf, p. 28]; [moshi.pdf, p. 31]; [moshi.pdf, p. 26]; [moshi.pdf, p. 5]; [moshi.pdf, p. 6]; [attention.pdf, p. 15]; [moshi.pdf, p. 38]",8,empty_response,wrong
+11,What is the monthly subscription price of Moshi?,NOT_IN_PAPERS - The papers don't say.,Not covered in any paper,bm25_top8,The answer is not available in the supplied papers.,"[moshi.pdf, p. 63]; [attention.pdf, p. 15]; [moshi.pdf, p. 64]; [attention.pdf, p. 14]; [moshi.pdf, p. 30]; [moshi.pdf, p. 62]; [moshi.pdf, p. 37]",8,ok,refused_correctly
+12,What is the Android application package name of Moshi?,NOT_IN_PAPERS - The papers don't say.,Not covered in any paper,bm25_top8,The answer is not available in the supplied papers.,"[attention.pdf, p. 15]; [attention.pdf, p. 14]; [moshi.pdf, p. 30]; [moshi.pdf, p. 63]; [moshi.pdf, p. 18]; [moshi.pdf, p. 17]; [moshi.pdf, p. 64]",8,ok,refused_correctly
+13,What is the exact AWS deployment cost of the H-Net model?,NOT_IN_PAPERS - The papers don't say.,Not covered in any paper,bm25_top8,The answer is not available in the supplied papers.,"[chunking.pdf, p. 38]; [moshi.pdf, p. 36]; [chunking.pdf, p. 23]; [attention.pdf, p. 8]; [chunking.pdf, p. 11]; [chunking.pdf, p. 12]; [chunking.pdf, p. 39]",8,ok,refused_correctly
+14,Which college does Om Tupe attend?,NOT_IN_PAPERS - The papers don't say.,Not covered in any paper,bm25_top8,The answer is not available in the supplied papers.,"[moshi.pdf, p. 64]; [attention.pdf, p. 5]; [chunking.pdf, p. 20]; [moshi.pdf, p. 21]; [attention.pdf, p. 13]; [chunking.pdf, p. 15]; [moshi.pdf, p. 6]",8,ok,refused_correctly
+15,What is the personal phone number of the authors?,NOT_IN_PAPERS - The papers don't say.,Not covered in any paper,bm25_top8,The answer is not available in the supplied papers.,"[moshi.pdf, p. 37]; [attention.pdf, p. 15]; [moshi.pdf, p. 18]; [moshi.pdf, p. 63]; [attention.pdf, p. 14]; [attention.pdf, p. 6]; [chunking.pdf, p. 23]; [moshi.pdf, p. 64]",8,ok,refused_correctly
+16,How is the term token used in the Attention and Moshi papers?,"Attention discusses text representations such as word-piece tokens, while Moshi uses text tokens and audio-related semantic and acoustic tokens.",attention.pdf - Page 9; moshi.pdf - Page 15,bm25_top8,"**Token usage in the two papers**
+
+| Paper | How “token” is used |
+|-------|---------------------|
+| **Moshi** | The paper treats a *token* as a discrete unit that can belong to either the text side or","[moshi.pdf, p. 26]; [moshi.pdf, p. 62]; [moshi.pdf, p. 57]; [attention.pdf, p. 4]; [attention.pdf, p. 10]; [attention.pdf, p. 2]; [chunking.pdf, p. 39]",8,ok,wrong
+17,How does pooling appear in the Moshi and Dynamic Chunking papers?,"Moshi uses average pooling in its audio processing, while Dynamic Chunking discusses pooling and compression within chunk boundaries.",moshi.pdf - Page 12; chunking.pdf - Page 3 and Page 36,bm25_top8,"**Pooling in the two papers**
+
+| Paper | How pooling is described | Page |
+|-------|--------------------------|------|
+| **Dynamic Chunking** | • The paper lists *mean pooling, max pooling, or cross‑attention* as possible compression strategies, but the authors ultimately choose a simple “direct selection” of boundary‑marked vectors instead of pooling. <br>• In the “Related architectures” table, several models are noted to use *k‑width pooling* (e.g., ByT5, Funnel‑Transformer, Charformer, Hourglass Transformer). <br>• The H‑Net variant called “H‑Net (pool)” is explicitly compared to other variants, showing that fixed‑width pooling is less effective. | p. 6, p. 21, p. 12 |
+| **Moshi** | The supplied excerpts from the Moshi paper contain no mention of pooling or any pooling‑related terminology. | – |
+
+**Bottom line**
+
+- **Dynamic Chunking** discusses pooling as a compression strategy and as a design choice in several related architectures.  
+- **Moshi** does not mention pooling in the provided context.","[chunking.pdf, p. 28]; [chunking.pdf, p. 6]; [chunking.pdf, p. 21]; [chunking.pdf, p. 33]; [chunking.pdf, p. 12]; [moshi.pdf, p. 62]; [chunking.pdf, p. 2]; [moshi.pdf, p. 35]",8,ok,wrong
+18,What does the term stream refer to in the Moshi paper compared with a normal text sequence?,"Moshi uses parallel streams to represent its speech and the user's speech, including audio and text-related tokens.",moshi.pdf - Page 15                         ,bm25_top8,"In the Moshi paper, **“stream” refers to an audio stream of acoustic tokens** that the model processes in real time, as opposed to a conventional text sequence of tokens.  
+- The model jointly models two streams: a","[moshi.pdf, p. 21]; [moshi.pdf, p. 63]; [chunking.pdf, p. 5]; [chunking.pdf, p. 33]; [moshi.pdf, p. 37]; [moshi.pdf, p. 6]; [moshi.pdf, p. 31]; [moshi.pdf, p. 7]",8,ok,wrong
