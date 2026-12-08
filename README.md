@@ -38,8 +38,10 @@ The system follows a six-stage pipeline:
 - LLM API: Groq
 - Language Model: GPT-OSS-20B
 - Retrieval Algorithm: BM25
-- Libraries: Rank-BM25, NumPy, HTTPX
+- Libraries: Rank-BM25, Groq, PyPDF, Requests, FastAPI, Uvicorn, HTTPX
 - Data Formats: JSON and CSV
+- Development Tools: Git and GitHub
+
 
 ## Reliability and Evaluation
 
