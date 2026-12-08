@@ -93,7 +93,11 @@ cd Relay-RAG-Research-Assistant
 
 ### 2. Install dependencies
 
-Install the dependencies required by the project. A complete `requirements.txt` will be provided after verifying all imports.
+Install all required Python libraries using:
+
+```bash
+python -m pip install -r requirements.txt
+```
 
 ### 3. Configure the Groq API key
 
