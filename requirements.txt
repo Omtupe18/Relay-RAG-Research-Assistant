@@ -1,0 +1,7 @@
+rank-bm25
+groq
+pypdf
+requests
+fastapi
+uvicorn
+httpx
