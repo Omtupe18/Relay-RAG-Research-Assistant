@@ -68,21 +68,29 @@ Experimental results are stored in CSV and JSON files.
 
 ## Repository Structure
 
+- `README.md` – Project overview, features and setup instructions.
+- `requirements.txt` – Required Python libraries.
 - `pipeline.py` – Main RAG question-answering pipeline.
-- `chunk_papers.py` – Processes and chunks research papers.
-- `get_papers.py` – Retrieves research papers.
-- `quality_evaluation.py` – Evaluates answer quality.
+- `chunk_papers.py` – Extracts and chunks research papers.
+- `get_papers.py` – Downloads research papers.
+- `quality_evaluation.py` – Evaluates generated answer quality.
 - `retrieval_comparison.py` – Compares retrieval configurations.
 - `fake_groq.py` – Simulates Groq API behaviour.
-- `load_tester.py` – Performs load testing.
+- `load_tester.py` – Performs API load testing.
 - `measure_groq.py` – Measures Groq API performance.
-- `retry_empty.py` – Handles retry experiments.
+- `retry_empty.py` – Retries questions with empty answers.
 - `data/` – Stores processed document chunks.
 - `papers/` – Contains research papers.
 - `questions.csv` – Evaluation questions.
-- `results.csv` – Experimental results.
+- `results.csv` – Load-testing results.
 - `groq_measurements.csv` – API measurement results.
+- `groq_measurements.json` – Detailed API measurement data.
 - `retrieval_comparison.csv` – Retrieval comparison results.
+- `quality_review.csv` – Answer quality review data.
+- `quality_answers_backup.csv` – Backup of quality evaluation results.
+- `The_Relay_Submission.zip` – Project submission archive.
+- `The_Relay_Two_Page_Report.pdf` – Project report.
+- `The_Relay_Two_Page_Report_Editable.docx` – Editable project report.
 
 ## Setup
 
